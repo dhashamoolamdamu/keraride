@@ -1,6 +1,7 @@
 fastapi==0.109.2
 uvicorn[standard]==0.27.1
-pydantic==2.6.1
+pydantic[email]==2.6.1
+email-validator==2.1.0.post1
 pydantic-settings==2.1.0
 SQLAlchemy==2.0.25
 GeoAlchemy2==0.14.3
